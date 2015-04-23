@@ -2,7 +2,7 @@
 
 ***
 
-If you want to make a game with my game API, you must first download the jar file and the documentation first. Both of these can be found at [Dillon's Game API](httphttps://github.com/dg092099/Dillon-s-Java-Game-API/releases). The first thing to do is that you must set your IDE to use my software. Once you do this, simply make a main method.
+If you want to make a game with my game API, you must first download the jar file and the documentation first. Both of these can be found at [Dillon's Game API](https://github.com/dg092099/Dillon-s-Java-Game-API/releases). The first thing to do is that you must set your IDE to use my software. Once you do this, simply make a main method.
 
 Once you do the above, you must interface with the class named, "Core," there, you will have two methods, a method to setup the game and a method to start it. Run both. The setup command will ask for the screen's width, height, title and an icon to be put on the top right corner of the window. The other command, start asks for a few different arguments. These are the target FPS, a background image, and a mode. The mode would be either tiles or side scroller. Use the CanvasController class to access these values.
 
