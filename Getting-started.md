@@ -12,7 +12,7 @@ Once you do this, try running the program. If everything worked correctly, a win
 ***
 
 That's all there would be to start the game initially. From here you can explore a few different subjects on what to do now. You can go onto a few different things.
-* Gui with the guiManager (Coming soon)
+* [Gui with the guiManager](https://github.com/dg092099/Dillons-Java-Game-API/wiki/Gui-with-the-GuiManager)
 * Using entities (Coming soon)
 * Operating the event system (Coming soon)
 * Basic networking (Coming soon)
