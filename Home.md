@@ -2,6 +2,6 @@
 
 ***
 
-The game API is currently version 1.12. Download at: [Github](https://github.com/dg092099/Dillons-Java-Game-API/releases/tag/1.12)
+The game API is currently version 1.13. Download at: [Github](https://github.com/dg092099/Dillons-Java-Game-API/releases/tag/V1.13)
 
 There are a few [tutorials](https://github.com/dg092099/Dillon-s-Java-Game-API/wiki/tutorials) on how to get started and how to do things with it.
